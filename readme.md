@@ -6,7 +6,7 @@ Wanderlust is a travel platform that allows users to explore and share their fav
 
 ## Live Project
 
-Check out the live project: [Wanderlust Live](https://wanderlust-hub.vercel.app/)
+Check out the live project: [Wanderlust Live]
 
 ## Technologies Used
 
